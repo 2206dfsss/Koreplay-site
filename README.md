@@ -30,15 +30,15 @@ Koreplay uses Trakt but is not endorsed or certified by Trakt.
 ## 流量与下载统计
 
 > [!NOTE]
-> 以下所有数据均由 GitHub API 与实时统计服务动态生成，自动随版本发布与下载实时更新。
+> 以下所有数据均由 GitHub API 与实时统计服务动态生成，自动随版本发布与下载实时更新；应用内插件市场的本体更新与插件安装次数会单独统计。
 
 <div align="center">
 
 <a href="https://github.com/ingriddaleusag-dotcom/Koreplay-site/releases">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light" />
-    <img alt="Koreplay-site 实时数据概览" src="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light" width="840" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=dark&amp;v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light&amp;v=2" />
+    <img alt="Koreplay-site 实时数据概览" src="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light&amp;v=2" width="840" />
   </picture>
 </a>
 
