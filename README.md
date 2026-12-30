@@ -30,20 +30,17 @@ Koreplay uses Trakt but is not endorsed or certified by Trakt.
 ## 流量与下载统计
 
 > [!NOTE]
-> 以下所有数据均由 GitHub API 与实时统计服务动态生成，自动随版本发布与访问量实时更新。Releases 下载量统计 GitHub Releases 附件下载；插件市场下载单独统计应用内市场更新与插件安装次数。
+> 以下所有数据均由 GitHub API 与实时统计服务动态生成，自动随版本发布与下载实时更新。
 
 <div align="center">
 
-### 实时数据看板
-
-| 指标 | 实时统计 |
-| :---: | :---: |
-| **累计总下载量** | ![Total Downloads](https://img.shields.io/github/downloads/ingriddaleusag-dotcom/Koreplay-site/total?style=flat-square&logo=github&label=All%20Releases&color=10b981) |
-| **最新版本下载量** | ![Latest Downloads](https://img.shields.io/github/downloads/ingriddaleusag-dotcom/Koreplay-site/latest/total?style=flat-square&logo=icloud&label=Latest%20Release&color=6366f1) |
-| **插件市场下载** | ![Market Total](https://img.shields.io/endpoint?url=https%3A%2F%2Fkoreplay-market-stats.ingriddaleusag.workers.dev%2Fbadge%3Fmetric%3Dtotal&style=flat-square&logo=android) ![Host Updates](https://img.shields.io/endpoint?url=https%3A%2F%2Fkoreplay-market-stats.ingriddaleusag.workers.dev%2Fbadge%3Fmetric%3Dhost&style=flat-square) ![Plugin Installs](https://img.shields.io/endpoint?url=https%3A%2F%2Fkoreplay-market-stats.ingriddaleusag.workers.dev%2Fbadge%3Fmetric%3Dplugin&style=flat-square) |
-| **仓库访问流量** | ![Page Views](https://komarev.com/ghpvc/?username=ingriddaleusag-dotcom-Koreplay-site&label=Total%20Views&color=ec4899&style=flat-square) ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=ingriddaleusag-dotcom.Koreplay-site&left_text=Visitors&right_color=%230ea5e9) |
-| **版本与活跃度** | ![Latest Version](https://img.shields.io/github/v/release/ingriddaleusag-dotcom/Koreplay-site?style=flat-square&logo=github&label=Version&color=0ea5e9) ![Release Date](https://img.shields.io/github/release-date/ingriddaleusag-dotcom/Koreplay-site?style=flat-square&label=Updated&color=0284c7) |
-| **社区关注度** | ![Stars](https://img.shields.io/github/stars/ingriddaleusag-dotcom/Koreplay-site?style=flat-square&logo=github&color=f59e0b) ![Forks](https://img.shields.io/github/forks/ingriddaleusag-dotcom/Koreplay-site?style=flat-square&logo=github&color=8b5cf6) ![Issues](https://img.shields.io/github/issues/ingriddaleusag-dotcom/Koreplay-site?style=flat-square&logo=github&color=ef4444) |
+<a href="https://github.com/ingriddaleusag-dotcom/Koreplay-site/releases">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light" />
+    <img alt="Koreplay-site 实时数据概览" src="https://koreplay-market-stats.ingriddaleusag.workers.dev/card.svg?repo=site&amp;theme=light" width="840" />
+  </picture>
+</a>
 
 ### Star 增长趋势
 
